@@ -1,0 +1,5 @@
+# MediaPipe also requires the contrib distribution, which provides cv2.
+opencv-contrib-python==4.11.0.86
+# Keep the legacy mp.solutions API used by gesture_tracker.py.
+mediapipe==0.10.21
+pyserial==3.5

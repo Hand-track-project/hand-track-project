@@ -1,0 +1,4 @@
+python/.venv/
+python/__pycache__/
+python/notification_config.json
+.build/
